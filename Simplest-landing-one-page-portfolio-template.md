@@ -1,4 +1,4 @@
-My first try to make somethink usefull.
+My first try to make something usefull.
  <a href="https://github.com/himelsky"> Simplest landing one page portfolio template   </button> </a></p>
   <p>  <a target="_blank" href="https://unsplash.com"> Unsplash</a> (all photos)</p>
 
